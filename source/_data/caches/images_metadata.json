@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "images": {
+    "https://miles-fang.github.io/pic/wenzhang/test_pic.jpg": {
+      "updatedAt": "2026-12-08T07:42:12.604Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 417,
+        "height": 398
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          95.9337,
+          35.6993,
+          40.5507,
+          1
+        ]
+      }
+    },
+    "https://miles-fang.github.io/test_pic.jpg": {
+      "updatedAt": "2026-12-08T07:15:45.482Z",
+      "error": "Local image route not found: test_pic.jpg",
+      "retryAfter": 1796800545482
+    }
+  }
+}

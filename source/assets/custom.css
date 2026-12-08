@@ -1,0 +1,5 @@
+:root {
+  --bg-body: #f7f3ec !important;   /* 页面主背景：暖米色 */
+  --bg-card: #fffcf7 !important;   # 卡片背景：微暖白
+  --text: #3d3630 !important;      # 正文色：暖黑
+}

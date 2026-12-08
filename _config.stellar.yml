@@ -1,0 +1,51 @@
+leftbar:
+  enabled: true
+  menu_columns: 1
+  brand:
+    name: Miles.Fang
+    tagline: 记录想法、技术与生活
+    image:
+      src: /pic/data/p1.jpg
+      variant: avatar
+    href: /
+  menu:
+    - id: post
+      title: 文章
+      url: /
+    - id: archives
+      title: 归档
+      url: /archives/
+    - id: tags
+      title: 标签
+      url: /tags/
+    - id: about
+      title: 关于
+      url: /about/
+
+profiles:
+  home:
+    active_menu: post
+  blog_index:
+    active_menu: post
+  post:
+    active_menu: post
+  page:
+    active_menu: about
+
+appearance:
+  preset: minimal
+  color_scheme: light
+  colors:
+    primary: '#8b6f47'
+    accent: '#c98d5e'
+    link: '#a0522d'
+
+inject:
+  head_end: '<link rel="stylesheet" href="/assets/custom.css">'
+
+footer:
+  content: "© 2026 Miles.Fang · 保持记录，保持思考。"
+
+article:
+  footer:
+    share: [qrcode,x,telegram,email]   # 或者 [] 全部关闭
