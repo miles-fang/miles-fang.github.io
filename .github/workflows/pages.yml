@@ -26,7 +26,9 @@ jobs:
           key: ${{ runner.OS }}-npm-cache
 
       - name: Install Dependencies
-        run: npm install
+        run: |
+          npm install
+          cd themes/stellar && npm install
 
       - name: Build
         run: npx hexo generate
