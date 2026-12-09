@@ -9,4 +9,4 @@ date: 2026-12-08 10:00:00
 
 * 人生随机，随机记录。
 
-![](/pic/wenzhang/xiaoguan.jpg)
+![毕业1.5年](/pic/data/xiaoguan.jpg)

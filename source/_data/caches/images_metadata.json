@@ -1,6 +1,25 @@
 {
   "version": 1,
   "images": {
+    "https://miles-fang.github.io/pic/data/xiaoguan.jpg": {
+      "updatedAt": "2026-12-09T16:20:20.387Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1440,
+        "height": 1080
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          7.1666,
+          1.9477,
+          60.7103,
+          1
+        ]
+      }
+    },
     "https://miles-fang.github.io/pic/wenzhang/test_pic.jpg": {
       "updatedAt": "2026-12-08T07:42:12.604Z",
       "dimensions": {
