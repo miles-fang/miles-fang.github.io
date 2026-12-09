@@ -1,3 +1,7 @@
+favicon:
+  enable: true
+  link: /pic/data/favicon.png
+
 leftbar:
   enabled: true
   menu_columns: 1

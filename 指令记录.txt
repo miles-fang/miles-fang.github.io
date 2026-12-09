@@ -9,3 +9,5 @@ git commit -m "更新文章/修改配置"
 git push
 
 文章图片路径：![图片描述](/pic/wenzhang/test_pic.jpg)
+
+本地启动 有start.sh脚本
