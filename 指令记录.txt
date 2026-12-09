@@ -3,11 +3,11 @@ Git指令：
 git add .
 
 # 2. 提交这些修改，并写一句备注（引号里的字你可以随便改）
-git commit -m "更新文章/修改配置"
+git commit -m "message"
 
 # 3. 推送到 GitHub
 git push
 
-文章图片路径：![图片描述](/pic/wenzhang/test_pic.jpg)
+markdown图片路径：![图片描述](/pic/wenzhang/test_pic.jpg)   （默认在source文件夹下）
 
-本地启动 有start.sh脚本
+本地启动 有start.sh脚本 直接点击即可
