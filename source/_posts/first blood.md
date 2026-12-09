@@ -1,10 +1,10 @@
 ---
-title: 记录正式第一篇博客
+title: First Blood_Test
 date: 2026-12-08 15:30:00
 tags: 
   - test
 categories:
-  - 日常记录
+  - 
 ---
 
 现在开始记录喽，主要测试标题和图片
