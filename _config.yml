@@ -3,10 +3,10 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: 网站标题
-subtitle: 网站副标题
-description: 网站描述
-keywords: 网站的关键词
+title: Milesの博客
+subtitle: Milesの博客
+description: 从代码走向市场，在成交与博弈中，记录自己如何一步步拿到想要的生活。
+keywords: Miles,博客,github
 author: Miles.Fang
 language: zh-CN
 timezone: Asia/Shanghai
