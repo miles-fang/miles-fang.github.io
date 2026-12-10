@@ -1,6 +1,8 @@
-favicon:
-  enable: true
-  link: /pic/data/favicon.png
+# favicon: /pic/data/favicon.png
+  #enable: true
+  #link: /pic/data/favicon.png
+  #inject:
+  #head: '<link rel="icon" href="/pic/data/favicon.png">'
 
 leftbar:
   enabled: true
@@ -25,6 +27,7 @@ leftbar:
     - id: about
       title: 关于
       url: /about/
+    
 
 profiles:
   home:
@@ -52,4 +55,4 @@ footer:
 
 article:
   footer:
-    share: [qrcode,x,telegram,email]   # 或者 [] 全部关闭
+    share: [qrcode,x,telegram,email]   # 文章底部按钮
